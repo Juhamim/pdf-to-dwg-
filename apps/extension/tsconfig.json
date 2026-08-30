@@ -1,0 +1,21 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "baseUrl": ".",
+    "paths": {
+      "@vectorcad/shared-types": ["../../packages/shared-types/src"],
+      "@vectorcad/cad-geometry": ["../../packages/cad-geometry/src"],
+      "@vectorcad/cad-core": ["../../packages/cad-core/src"],
+      "@vectorcad/cad-dxf": ["../../packages/cad-dxf/src"],
+      "@vectorcad/pdf-engine": ["../../packages/pdf-engine/src"],
+      "@vectorcad/ocr-engine": ["../../packages/ocr-engine/src"],
+      "@vectorcad/recognition-engine": ["../../packages/recognition-engine/src"],
+      "@vectorcad/rendering-engine": ["../../packages/rendering-engine/src"],
+      "@vectorcad/ui": ["../../packages/ui/src"]
+    }
+  },
+  "include": ["src"]
+}

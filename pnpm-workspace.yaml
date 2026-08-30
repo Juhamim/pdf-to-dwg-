@@ -1,0 +1,7 @@
+packages:
+  - "packages/*"
+  - "apps/*"
+  - "services/*"
+allowBuilds:
+  esbuild: set this to true or false
+  tesseract.js: set this to true or false
