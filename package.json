@@ -1,0 +1,25 @@
+{
+  "name": "vectorcad",
+  "version": "0.1.0",
+  "private": true,
+  "description": "VectorCAD — Turn engineering PDFs into editable CAD",
+  "scripts": {
+    "dev": "pnpm --filter @vectorcad/extension dev",
+    "build": "pnpm --filter @vectorcad/extension build",
+    "preview": "pnpm --filter @vectorcad/extension preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint packages/ apps/ --ext .ts,.tsx",
+    "typecheck": "pnpm -r typecheck",
+    "format": "prettier --write \"**/*.{ts,tsx,css,json,md}\""
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.56.0",
+    "jsdom": "^30.0.1",
+    "prettier": "^3.2.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
